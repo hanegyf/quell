@@ -1,3 +1,0 @@
-/home/squid2010/Projects/quell/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate.dir
-/home/squid2010/Projects/quell/build/_deps/googletest-subbuild/CMakeFiles/edit_cache.dir
-/home/squid2010/Projects/quell/build/_deps/googletest-subbuild/CMakeFiles/rebuild_cache.dir
